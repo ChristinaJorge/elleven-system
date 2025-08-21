@@ -1,0 +1,36 @@
+// =========================
+// Navegação entre seções
+// =========================
+function showSection(sectionId) {
+  document.querySelectorAll('.section').forEach(section => {
+    section.classList.add('hidden');
+  });
+
+  document.getElementById(sectionId).classList.remove('hidden');
+
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    btn.classList.remove('bg-green-50', 'text-green-700', 'border-l-4', 'border-green-600');
+    btn.classList.add('text-gray-700', 'hover:bg-gray-50');
+  });
+
+  event.target.classList.remove('text-gray-700', 'hover:bg-gray-50');
+  event.target.classList.add('bg-green-50', 'text-green-700', 'border-l-4', 'border-green-600');
+}
+
+// =========================
+// Modal
+// =========================
+function openModal(modalId) {
+  document.getElementById(modalId).classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(modalId) {
+  document.getElementById(modalId).classList.add('hidden');
+  document.body.style.overflow = 'auto';
+}
+
+// =========================
+// TODO: Cole aqui todas as outras funções
+// (cadastrarAtleta, renderAtletasTable, saveAtletasData etc.)
+// =========================
